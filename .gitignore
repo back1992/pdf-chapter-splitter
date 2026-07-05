@@ -1,0 +1,8 @@
+# Exclude large PDF files
+*.pdf
+*_chapters/
+output*
+__pycache__/
+*.egg-info/
+.env
+.pytest_cache/

@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-chapter-splitter"
+version = "1.0.0"
+description = "Detect chapter boundaries in book PDFs and split into individual chapter files"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Your Name", email = "your.email@example.com"}
+]
+keywords = ["pdf", "chapter", "split", "book", "pymupdf"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "PyMuPDF>=1.24.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "black>=23.0",
+    "mypy>=1.0",
+]
+
+[project.scripts]
+pdf-chapters = "pdf_chapter_splitter.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/yourusername/pdf-chapter-splitter"
+Repository = "https://github.com/yourusername/pdf-chapter-splitter"
+
+[tool.setuptools.packages.find]
+include = ["pdf_chapter_splitter*"]
